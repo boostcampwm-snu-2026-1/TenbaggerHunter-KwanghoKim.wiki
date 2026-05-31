@@ -1,4 +1,4 @@
-# Ten Bagger Finder Wiki
+# Tenbagger Hunter Wiki
 
 AI 기반 글로벌 주식 리서치 어시스턴트 — 프로젝트 위키입니다.
 
